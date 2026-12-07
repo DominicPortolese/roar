@@ -1,0 +1,42 @@
+[
+  {
+    "id": "cow-edited", "file": "references/edited-cow.wav", "label": "Cow moo",
+    "source": "https://freesound.org/s/177253/", "credit": "JosephSardin",
+    "license": "CC0", "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+    "id": "duck-edited", "file": "references/edited-duck.wav", "label": "Duck quack",
+    "source": "https://freesound.org/s/188375/", "credit": "calodas",
+    "license": "CC0", "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+    "id": "horse-edited", "file": "references/edited-horse.wav", "label": "Horse whinny",
+    "source": "https://freesound.org/s/347036/", "credit": "Kubuzz",
+    "license": "CC0", "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+    "id": "pig-edited", "file": "references/edited-pig.wav", "label": "Pig oink",
+    "source": "https://freesound.org/s/365135/", "credit": "gibarroule",
+    "license": "CC0", "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+    "id": "dog-edited", "file": "references/edited-dog.wav", "label": "Dog bark",
+    "source": "https://freesound.org/s/386766/", "credit": "ken788",
+    "license": "CC0", "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+    "id": "rooster-edited", "file": "references/edited-rooster.wav", "label": "Rooster crow",
+    "source": "https://freesound.org/s/391313/", "credit": "cabled_mess",
+    "license": "CC0", "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+    "id": "cat-edited", "file": "references/edited-cat.wav", "label": "Cat meow",
+    "source": "https://freesound.org/s/412017/", "credit": "skymary",
+    "license": "CC0", "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  },
+  {
+    "id": "sheep-edited", "file": "references/edited-sheep.wav", "label": "Sheep bleat",
+    "source": "https://freesound.org/s/803460/", "credit": "TheKingOfGeeks360",
+    "license": "CC0", "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/"
+  }
+]

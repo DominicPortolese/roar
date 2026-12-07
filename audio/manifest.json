@@ -1,0 +1,122 @@
+[
+  {
+    "id": "dog-bark",
+    "file": "references/dog.wav",
+    "label": "Dog bark",
+    "source": "https://freesound.org/people/nfrae/sounds/100032/",
+    "credit": "nfrae, via Karol J. Piczak's ESC-10",
+    "license": "CC BY 3.0 (ESC-10 distribution)",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "originalLicense": "CC0, per the ESC-10 attribution file",
+    "datasetSource": "https://github.com/karoldvl/ESC-50/blob/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-100032-A-0.wav",
+    "modifications": "Leading silence trimmed, normalized, converted to mono 16 kHz signed 16-bit PCM WAV, capped at 4.5 seconds."
+  },
+  {
+    "id": "rooster-crow",
+    "file": "references/rooster.wav",
+    "label": "Rooster crow",
+    "source": "https://freesound.org/people/jimblodget/sounds/26806/",
+    "credit": "jimblodget, via Karol J. Piczak's ESC-10",
+    "license": "CC BY 3.0 (ESC-10 distribution)",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "originalLicense": "CC BY, per the ESC-10 attribution file",
+    "datasetSource": "https://github.com/karoldvl/ESC-50/blob/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-26806-A-1.wav",
+    "modifications": "Leading silence trimmed, normalized, converted to mono 16 kHz signed 16-bit PCM WAV, capped at 4.5 seconds."
+  },
+  {
+    "id": "dog-spaniel",
+    "file": "references/1-110389-A-0.wav",
+    "label": "Dog bark",
+    "source": "https://freesound.org/people/soundscalpel.com/sounds/110389/",
+    "credit": "soundscalpel.com, via Karol J. Piczak's ESC-10",
+    "license": "CC BY 3.0 (ESC-10 distribution)",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "originalLicense": "CC BY, per the ESC-10 attribution file",
+    "datasetSource": "https://github.com/karoldvl/ESC-50/blob/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-110389-A-0.wav",
+    "modifications": "Leading silence trimmed, normalized, resampled, converted to mono PCM WAV, capped at 4.5 seconds."
+  },
+  {
+    "id": "dog-heigh-hoo",
+    "file": "references/1-30226-A-0.wav",
+    "label": "Dog bark",
+    "source": "https://freesound.org/people/Heigh-hoo/sounds/30226/",
+    "credit": "Heigh-hoo, via Karol J. Piczak's ESC-10",
+    "license": "CC BY 3.0 (ESC-10 distribution)",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "originalLicense": "CC0, per the ESC-10 attribution file",
+    "datasetSource": "https://github.com/karoldvl/ESC-50/blob/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-30226-A-0.wav",
+    "modifications": "Leading silence trimmed, normalized, resampled, converted to mono PCM WAV, capped at 4.5 seconds."
+  },
+  {
+    "id": "dog-george",
+    "file": "references/1-30344-A-0.wav",
+    "label": "Dog bark",
+    "source": "https://freesound.org/people/ronfont/sounds/30344/",
+    "credit": "ronfont, via Karol J. Piczak's ESC-10",
+    "license": "CC BY 3.0 (ESC-10 distribution)",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "originalLicense": "CC BY, per the ESC-10 attribution file",
+    "datasetSource": "https://github.com/karoldvl/ESC-50/blob/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-30344-A-0.wav",
+    "modifications": "Leading silence trimmed, normalized, resampled, converted to mono PCM WAV, capped at 4.5 seconds."
+  },
+  {
+    "id": "dog-mabel",
+    "file": "references/1-32318-A-0.wav",
+    "label": "Dog bark",
+    "source": "https://freesound.org/people/Bobby%20Beck/sounds/32318/",
+    "credit": "Bobby Beck, via Karol J. Piczak's ESC-10",
+    "license": "CC BY 3.0 (ESC-10 distribution)",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "originalLicense": "CC0, per the ESC-10 attribution file",
+    "datasetSource": "https://github.com/karoldvl/ESC-50/blob/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-32318-A-0.wav",
+    "modifications": "Leading silence trimmed, normalized, resampled, converted to mono PCM WAV, capped at 4.5 seconds."
+  },
+  {
+    "id": "rooster-citadel",
+    "file": "references/1-27724-A-1.wav",
+    "label": "Rooster crow",
+    "source": "https://freesound.org/people/philippe%20b/sounds/27724/",
+    "credit": "philippe b, via Karol J. Piczak's ESC-10",
+    "license": "CC BY 3.0 (ESC-10 distribution)",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "originalLicense": "CC0, per the ESC-10 attribution file",
+    "datasetSource": "https://github.com/karoldvl/ESC-50/blob/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-27724-A-1.wav",
+    "modifications": "Leading silence trimmed, normalized, resampled, converted to mono PCM WAV, capped at 4.5 seconds."
+  },
+  {
+    "id": "rooster-charliefarley",
+    "file": "references/1-34119-A-1.wav",
+    "label": "Rooster crow",
+    "source": "https://freesound.org/people/Charliefarley/sounds/34119/",
+    "credit": "Charliefarley, via Karol J. Piczak's ESC-10",
+    "license": "CC BY 3.0 (ESC-10 distribution)",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "originalLicense": "CC0, per the ESC-10 attribution file",
+    "datasetSource": "https://github.com/karoldvl/ESC-50/blob/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-34119-A-1.wav",
+    "modifications": "Leading silence trimmed, normalized, resampled, converted to mono PCM WAV, capped at 4.5 seconds."
+  },
+  {
+    "id": "rooster-dobroide",
+    "file": "references/1-39923-A-1.wav",
+    "label": "Rooster crow",
+    "source": "https://freesound.org/people/dobroide/sounds/39923/",
+    "credit": "dobroide, via Karol J. Piczak's ESC-10",
+    "license": "CC BY 3.0 (ESC-10 distribution)",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "originalLicense": "CC BY, per the ESC-10 attribution file",
+    "datasetSource": "https://github.com/karoldvl/ESC-50/blob/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-39923-A-1.wav",
+    "modifications": "Leading silence trimmed, normalized, resampled, converted to mono PCM WAV, capped at 4.5 seconds."
+  },
+  {
+    "id": "rooster-agfx",
+    "file": "references/1-43382-A-1.wav",
+    "label": "Rooster crow",
+    "source": "https://freesound.org/people/AGFX/sounds/43382/",
+    "credit": "AGFX, via Karol J. Piczak's ESC-10",
+    "license": "CC BY 3.0 (ESC-10 distribution)",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+    "originalLicense": "CC BY, per the ESC-10 attribution file",
+    "datasetSource": "https://github.com/karoldvl/ESC-50/blob/33c8ce9eb2cf0b1c2f8bcf322eb349b6be34dbb6/audio/1-43382-A-1.wav",
+    "modifications": "Leading silence trimmed, normalized, resampled, converted to mono PCM WAV, capped at 4.5 seconds."
+  }
+]

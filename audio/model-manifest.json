@@ -1,0 +1,15 @@
+{
+  "id": "google/yamnet/tensorflow2/yamnet/1",
+  "modelCard": "https://www.kaggle.com/models/google/yamnet/tensorFlow2/yamnet/1",
+  "publisher": "Google",
+  "download": "https://www.kaggle.com/api/v1/models/google/yamnet/tensorFlow2/yamnet/1/download",
+  "archiveSha256": "b80da2a1a56926fb0767205051a200dd7b3beaf3ea1ea126c42a53943996e5e0",
+  "archiveBytes": 14242921,
+  "weightsLicense": "Apache-2.0, per the model card for this version",
+  "sourceLicense": "Apache-2.0",
+  "sourceLicenseUrl": "https://github.com/tensorflow/models/blob/c14bf9ad91962cf189f9f58db2132c06247fcd53/LICENSE",
+  "format": "TensorFlow SavedModel",
+  "input": "One-dimensional float32 mono waveform at 16 kHz, samples in [-1, 1]",
+  "embeddings": "1024 dimensions per frame",
+  "runtime": { "tensorflow": "2.20.0", "numpy": "2.2.6" }
+}
